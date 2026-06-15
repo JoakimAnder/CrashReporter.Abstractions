@@ -1,0 +1,5 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/CrashReporter.Abstractions/CrashReporter.Abstractions.csproj" />
+  </Folder>
+</Solution>
