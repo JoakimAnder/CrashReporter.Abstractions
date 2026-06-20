@@ -10,5 +10,5 @@ public interface ISnapshotProvider
     /// Generates a snapshot. Called while handling a crash, so implementations should be fast and avoid throwing.
     /// </summary>
     /// <returns>A Snapshot instance representing current state.</returns>
-    ValueTask<Snapshot> TakeSnapshot(CancellationToken cancellationToken);
+    Snapshot TakeSnapshot();
 }
